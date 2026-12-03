@@ -8,12 +8,14 @@
 ![alt text](image-1.png)
 ## tercer resultado en escala de grises
 ![alt text](image-2.png)
-## Imagen rotada
-![alt text](image-10.png)
 ## Cuarto resultado deteccion de ojos y cara
 ![alt text](image-3.png)
 ## En terminal
 ![alt text](image-9.png)
+## Imagen rotada
+![alt text](image-10.png)
+## zona de recorte
+![alt text](salidas_0007/04_rotada_recorte.jpg)
 ## Recorte de la cara
 ![alt text](salidas_0007/05_crop.jpg)
 ## Quinto resultado Inter_Area
