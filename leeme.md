@@ -12,8 +12,10 @@
 ![alt text](image-10.png)
 ## Cuarto resultado deteccion de ojos y cara
 ![alt text](image-3.png)
-## En terminal 
+## En terminal
 ![alt text](image-9.png)
+## Recorte de la cara
+![alt text](salidas_0007/05_crop.jpg)
 ## Quinto resultado Inter_Area
 ![alt text](image-4.png)
 ## Sexto resultado Inter_Cubic
